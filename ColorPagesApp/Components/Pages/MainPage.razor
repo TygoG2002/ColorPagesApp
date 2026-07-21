@@ -8,9 +8,9 @@
 </div>
 
 @code {
-    private void GoToCamera() => Navigation.NavigateTo("/camera");
-    private void GoToGallery() => Navigation.NavigateTo("/gallery");
-
     [Inject]
     private NavigationManager Navigation { get; set; } = default!;
+
+    private void GoToCamera() => Navigation.NavigateTo("/camera");
+    private void GoToGallery() => Navigation.NavigateTo("/gallery");
 }

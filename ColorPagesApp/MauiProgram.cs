@@ -1,5 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 using System.Globalization;
+using ColorPagesApp.Services;
 
 namespace ColorPagesApp
 {
@@ -19,6 +20,7 @@ namespace ColorPagesApp
                 });
 
             builder.Services.AddMauiBlazorWebView();
+            builder.Services.AddSingleton<ColoringPageService>();
 
 #if DEBUG
             builder.Services.AddBlazorWebViewDeveloperTools();
