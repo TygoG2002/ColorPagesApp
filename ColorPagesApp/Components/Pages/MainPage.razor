@@ -1,0 +1,16 @@
+@page "/"
+@using ColorPagesApp.Resources.Strings
+
+<div class="container">
+    <h1>@AppStrings.MainTitle</h1>
+    <button @onclick="GoToCamera">@AppStrings.TakePhotoButton</button>
+    <button @onclick="GoToGallery">@AppStrings.GalleryButton</button>
+</div>
+
+@code {
+    private void GoToCamera() => Navigation.NavigateTo("/camera");
+    private void GoToGallery() => Navigation.NavigateTo("/gallery");
+
+    [Inject]
+    private NavigationManager Navigation { get; set; } = default!;
+}

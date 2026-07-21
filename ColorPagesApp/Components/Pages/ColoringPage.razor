@@ -1,0 +1,11 @@
+@page "/coloring"
+@using ColorPagesApp.Resources.Strings
+
+<h2>@AppStrings.ColoringTitle</h2>
+<button @onclick="Back">@AppStrings.BackButton</button>
+
+@code {
+    [Inject]
+    private NavigationManager Navigation { get; set; } = default!;
+    private void Back() => Navigation.NavigateTo("/");
+}
